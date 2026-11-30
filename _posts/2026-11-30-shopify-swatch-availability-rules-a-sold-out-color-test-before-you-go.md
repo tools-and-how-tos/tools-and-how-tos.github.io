@@ -2,14 +2,12 @@
 layout: post
 title: "Shopify Swatch Availability Rules: A Sold-Out Color Test Before You Go Live"
 description: "Use a simple decision card to show, disable, or hide sold-out Shopify color swatches without misleading shoppers."
-date: 2026-11-30 16:35:55 +0000
+date: 2026-11-30 16:43:15 +0000
 categories: [tools, how-to]
 tags: [shopify, product-variants, inventory, swatches]
 canonical_url: ""
 image: "/assets/img/posts/2026-11-30-shopify-swatch-availability-rules-a-sold-out-color-test-before-you-go/cover-ae99306b2d70.webp"
 ---
-
-# Shopify Swatch Availability Rules: A Sold-Out Color Test Before You Go Live
 
 A color swatch should never make a shopper guess whether a color can be bought. Before you publish, give every sold-out color one explicit behavior: **available**, **preorder**, or **unavailable**. Then make the product page and collection grid tell the same story.
 
