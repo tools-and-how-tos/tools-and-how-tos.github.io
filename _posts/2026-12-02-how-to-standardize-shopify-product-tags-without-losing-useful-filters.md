@@ -2,7 +2,7 @@
 layout: post
 title: "How to Standardize Shopify Product Tags Without Losing Useful Filters"
 description: "A safe Shopify product-tag cleanup workflow: map duplicate labels, test a small sample, run a scoped bulk update, and verify filters."
-date: 2026-12-02 00:33:57 +0000
+date: 2026-12-02 00:34:30 +0000
 categories: [tools, how-to]
 tags: [shopify, product-tags, catalog-management, bulk-editing]
 canonical_url: ""
