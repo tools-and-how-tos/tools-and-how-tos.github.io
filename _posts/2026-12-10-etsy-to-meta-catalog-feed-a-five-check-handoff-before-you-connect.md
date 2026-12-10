@@ -13,7 +13,7 @@ image: "/assets/img/posts/2026-12-10-etsy-to-meta-catalog-feed-a-five-check-hand
 
 Before you connect an Etsy feed to Meta Commerce Manager, check the domain, listing links, variations, product data, and refresh plan. A feed URL makes the import repeatable; it does not make bad source data safe. Do the five checks below first, then use [Catalog Generator for Etsy](https://catalog-generator.webyze.com/) to supply the hosted feed.
 
-That order matters. Meta describes a catalog as the source of products for ads and shops, and its troubleshooting guidance says to correct data at the system that supplied it. In practice, a clean handoff gives you one place to edit: Etsy for the listing, the feed for the translation, and Commerce Manager for review.
+That order matters. Meta describes a catalog as the source of products for ads and shops, and its Commerce Manager guide says data sources supply item information. In practice, a clean handoff gives you one place to edit: Etsy for the listing, the feed for the translation, and Commerce Manager for review.
 
 ![Four readiness checks for an Etsy catalog feed](/assets/img/posts/2026-12-10-etsy-to-meta-catalog-feed-a-five-check-handoff-before-you-connect/image-01-e0bf4d709dd2.webp)
 
@@ -39,7 +39,7 @@ Use the exact shop hostname buyers will reach. Do not treat a social profile URL
 
 Before generating a feed, open a small but representative sample: one simple listing, one listing with variations, and one personalized item. For each, test the public link, title, primary image, price, stock state, and option names. This is a source-of-truth test, not a cosmetic review.
 
-Meta recommends keeping prices and availability current, using good titles, descriptions, images, accurate links, categories, and variants. Its [catalog troubleshooting guidance](https://business.secure.facebook.com/business/shopping/blog/Catalog-tips-troubleshooting-%26-FAQs) also directs feed users back to the feed when item data is wrong. So write down the rule before connecting: edit the Etsy listing first, let the feed reflect it, then use Commerce Manager to confirm the result.
+Meta recommends keeping prices and availability current, using good titles, descriptions, images, accurate links, categories, and variants. Its [Commerce Manager guide](https://secure.facebook.com/business/shopping/blog/How-to-use-and-navigate-tools-in-Commerce-Manager) points to the catalog's items, issues, and data sources as the places to inspect and diagnose supply data. So write down the rule before connecting: edit the Etsy listing first, let the feed reflect it, then use Commerce Manager to confirm the result.
 
 A feed generator should not become a second editorial system. Catalog Generator says it reads the Etsy shop to build a feed and does not edit or delete Etsy listings. That is a useful boundary: change the listing where the customer buys, not in a downstream workaround.
 
@@ -73,7 +73,7 @@ Do not mark the handoff complete just because a feed has a green status. A feed 
 
 ## 5. Assign a refresh and review routine
 
-A hosted URL is only useful if its timing matches the shop's operating rhythm. Meta notes that scheduled feed timing should run after the source file is updated; its API documentation also warns that a full scheduled upload can replace the feed, including removing items missing from the next upload. That makes a lightweight review routine worthwhile.
+A hosted URL is only useful if its timing matches the shop's operating rhythm. Meta notes that scheduled feed timing should run after the source file is updated; its [product-feed reference](https://developers.facebook.com/docs/graph-api/reference/product-feed/) also warns that a full scheduled upload can replace the feed, including removing items missing from the next upload. That makes a lightweight review routine worthwhile.
 
 ![Scheduled catalog feed review and item inspection](/assets/img/posts/2026-12-10-etsy-to-meta-catalog-feed-a-five-check-handoff-before-you-connect/image-03-57bacf6f4649.webp)
 
