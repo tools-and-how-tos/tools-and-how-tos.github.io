@@ -9,8 +9,6 @@ canonical_url: ""
 image: "/assets/img/posts/2026-12-14-how-to-turn-a-product-update-into-a-credible-x-post/cover-719ba6ab5866.webp"
 ---
 
-# How to Turn a Product Update Into a Credible X Post
-
 A good product-update post is usually not a miniature changelog. It is one useful change, one reader consequence, and one claim you can stand behind. Before you draft, make a tiny claim ledger: keep what you can prove, qualify what depends on context, and cut what is merely internal excitement.
 
 That sounds slower than pasting a release note into a post generator. In practice, it prevents the two failures that make launch posts disposable: listing every feature and making a promise the product cannot reliably keep. The goal is not to make a change look bigger. It is to make the right reader understand why it matters.
