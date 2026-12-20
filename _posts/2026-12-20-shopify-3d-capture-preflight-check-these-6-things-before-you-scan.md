@@ -2,14 +2,12 @@
 layout: post
 title: "Shopify 3D Capture Preflight: Check These 6 Things Before You Scan"
 description: "A practical Shopify 3D capture checklist for choosing a scannable product, planning phone photos, and reviewing the finished GLB."
-date: 2026-12-20 19:34:23 +0000
+date: 2026-12-20 19:38:38 +0000
 categories: [tools, how-to]
 tags: [shopify, 3d-models, product-media, photogrammetry, ecommerce]
 canonical_url: ""
 image: "/assets/img/posts/2026-12-20-shopify-3d-capture-preflight-check-these-6-things-before-you-scan/cover-1c60e0e664a3.webp"
 ---
-
-# Shopify 3D Capture Preflight: Check These 6 Things Before You Scan
 
 A phone-based 3D model is worth making when a shopper needs to inspect shape, scale, or a physical detail that still photography leaves ambiguous. Before you open a capture app, qualify one product, one setup, and one review plan. That small preflight is the difference between a useful Shopify GLB and a gallery asset nobody can trust.
 
