@@ -9,8 +9,6 @@ canonical_url: ""
 image: "/assets/img/posts/2026-12-21-shopify-size-chart-units-when-to-show-inches-centimetres-or-both/cover-2d6e20c1031b.webp"
 ---
 
-# Shopify Size Chart Units: When to Show Inches, Centimetres, or Both
-
 A Shopify size chart should use the unit your shopper can measure in without doing mental arithmetic. For a mostly domestic catalog, one unit can be clearer; for an international audience, show a primary unit and offer a reliable conversion. The important part is that every number describes the same thing—either the garment or the body—not that the table has the most columns.
 
 That distinction is where many charts go sideways. A customer measures their chest, compares it to a flat-lay garment width, then blames the chart. Before you add a second unit, make the measurement object and method obvious.
